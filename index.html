@@ -1,54 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>primer pagina del año</title>
-    <link rel="stylesheet" href="style.css">
+    <title>1erProyectoGit</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <section>
-        <h1>header</h1>
-    </section>
-    <h1>primer pagina con repo GIT daniel gonzalez</h1>
-    </section>
+    <header>
+        <h1>Mi primer proyecto en Git</h1>
+        <h2>Subido a GitHub</h2>
+    </header>
 
-    <section>
-        <h2>Tecnologías</h2>
-        <p>HTML, CSS y control de versiones con Git.</p>
-    </section>
-    <section>
-        <img src="img/img2 .jpg" alt="">
-        <p>Para este desafío realicé la configuración y utilización de Git como sistema de control de versiones sobre un proyecto web básico desarrollado con HTML y CSS.
+    <main class="container">
+        <section class="comandos-section">
+            <h3>Comandos utilizados:</h3>
+            <ul class="comandos-list">
+                <li>git init</li>
+                <li>git add .</li>
+                <li>git commit -m "Primer commit"</li>
+                <li>git branch -M main</li>
+                <li>git remote add origin</li>
+                <li>git push -u origin main</li>
+            </ul>
+        </section>
 
-En primer lugar, verifiqué la instalación de Git en el entorno local. Al detectar que no estaba disponible, procedí a instalarlo correctamente en el sistema y confirmé su funcionamiento mediante el comando git --version. Una vez validada la instalación, configuré mis datos de usuario, estableciendo el nombre y el correo electrónico para identificar los commits.
+        <section class="galeria">
+            <div class="card">
+                <img src="img/.git init.jpg" alt="Paso 1: git init">
+                <div class="card-content">
+                    <h4>Paso 1: Inicializar el repositorio</h4>
+                    <p>Ejecutamos el comando <strong>git init</strong> para crear un nuevo repositorio Git en nuestra carpeta de proyecto. Este comando inicializa un repositorio vacío y crea la carpeta oculta .git que contendrá toda la información de control de versiones.</p>
+                </div>
+            </div>
 
-Luego, creé una carpeta para el proyecto y accedí a ella desde la terminal. Dentro de esta carpeta inicialicé un repositorio Git local utilizando el comando git init, lo que generó el repositorio necesario para comenzar a versionar el proyecto.
+            <div class="card">
+                <img src="img/.git init - reaccion.jpg" alt="Paso 2: Respuesta de git init">
+                <div class="card-content">
+                    <h4>Paso 2: Confirmación del sistema</h4>
+                    <p>Git confirma que el repositorio ha sido inicializado correctamente. El sistema crea automáticamente la estructura de carpetas necesaria dentro de .git para gestionar todos los archivos y cambios del proyecto de forma organizada.</p>
+                </div>
+            </div>
 
-A continuación, creé los archivos base del proyecto: index.html y style.css. Al ejecutar git status, pude identificar que estos archivos se encontraban en estado untracked, es decir, aún no estaban siendo seguidos por Git.
+            <div class="card">
+                <img src="img/.git init - REACCION ARCRHIVOS.jpg" alt="Paso 3: Estructura de archivos">
+                <div class="card-content">
+                    <h4>Paso 3: Árbol de archivos Git</h4>
+                    <p>Podemos observar el árbol de archivos que Git ha creado. Esta estructura incluye subdirectorios como hooks, objects, refs e info, que son fundamentales para el funcionamiento interno de Git y el seguimiento de las versiones de nuestro código.</p>
+                </div>
+            </div>
 
-Para el primer commit, agregué los archivos al área de staging con git add . y confirmé los cambios con git commit, registrando la estructura base del proyecto HTML. Este commit representó el punto inicial del proyecto.
+            <div class="card">
+                <img src="img/.git init - reaccion final con -m.jpg" alt="Paso 4: Git commit con mensaje">
+                <div class="card-content">
+                    <h4>Paso 4: Primer commit con mensaje</h4>
+                    <p>Ejecutamos <strong>git add .</strong> para agregar todos los archivos al área de staging, seguido de <strong>git commit -m "Primer commit"</strong> para guardar los cambios con un mensaje descriptivo. Este es nuestro primer punto de control en el historial del proyecto.</p>
+                </div>
+            </div>
 
-Posteriormente, realicé modificaciones en el archivo style.css, agregando estilos básicos para mejorar la presentación visual del sitio. Verifiqué los cambios con git status, añadí el archivo modificado al staging y realicé un segundo commit, registrando los estilos básicos del proyecto.
+            <div class="card">
+                <img src="img/.git init - REACCION ARCRHIVOS - copia.jpg" alt="Paso 5: Verificación final">
+                <div class="card-content">
+                    <h4>Paso 5: Verificación del repositorio</h4>
+                    <p>Verificamos nuevamente la estructura completa del repositorio después de realizar el commit. Todos los archivos están ahora siendo rastreados por Git y tenemos un historial de cambios que podemos consultar en cualquier momento usando comandos como git log.</p>
+                </div>
+            </div>
+        </section>
 
-Finalmente, realicé mejoras en el contenido del archivo HTML, agregando secciones y ajustando textos. Estos cambios fueron nuevamente registrados siguiendo el flujo correcto de versionado: verificación del estado, agregado al staging y creación de un tercer commit descriptivo.
+        <section class="comandos-section" style="margin-top: 3rem;">
+            <h3>Comandos adicionales:</h3>
+            <ul class="comandos-list">
+                <li>git commit -m "mensaje descriptivo"</li>
+                <li>git log</li>
+            </ul>
+        </section>
 
-Para finalizar, consulté el historial del repositorio utilizando git log --oneline, lo que me permitió verificar que el proyecto cuenta con un historial de commits claro, ordenado y representativo de cada etapa del desarrollo.
+        <section class="galeria">
+            <div class="card">
+                <div class="card-content">
+                    <h4>Paso 6: Git Commit con mensaje informativo</h4>
+                    <div class="terminal-box">
+                        <code>$ git commit -m "git commit sirve para devolver un mensaje por ejemplo informar el cambio de la fecha"</code>
+                    </div>
+                    <p>El comando <strong>git commit</strong> guarda los cambios en el historial del repositorio. La bandera <strong>-m</strong> nos permite agregar un mensaje descriptivo directamente desde la línea de comandos, explicando qué cambios se realizaron y por qué. Los mensajes claros son esenciales para mantener un historial comprensible del proyecto.</p>
+                </div>
+            </div>
 
-De esta manera, el proyecto quedó correctamente versionado, aplicando el flujo básico de Git y cumpliendo con los objetivos planteados en el desafío.</p>
-    </section>
+            <div class="card">
+                <div class="card-content">
+                    <h4>Paso 7: Resultado del Commit</h4>
+                    <div class="terminal-box">
+                        <code>[master (root-commit) a743edf] git commit sirve para devolver un mensaje por ejemplo informar el cambio de la fecha<br>
+                        7 files changed, 263 insertions(+)<br>
+                        create mode 100644 contacto.html<br>
+                        create mode 100644 css/style.css</code>
+                    </div>
+                    <p>Git confirma que el commit se realizó exitosamente en la rama <strong>master</strong>. Nos muestra un resumen con el identificador único del commit (a743edf), la cantidad de archivos modificados (7 files) y las líneas agregadas (263 insertions). También lista los archivos nuevos que fueron creados en este commit.</p>
+                </div>
+            </div>
 
-
-    <section>
-        <img src="img/img1.jpg" alt="">
-    </section>
-
-
+            <div class="card">
+                <div class="card-content">
+                    <h4>Paso 8: Ver el historial con Git Log</h4>
+                    <div class="terminal-box">
+                        <code>$ git log<br><br>
+                        commit a743edf54aa984e238c3572b287d2dfa0bcf1ffd (HEAD -> master)<br>
+                        Author: danicoins &lt;danicoins2024@gmail.com&gt;<br>
+                        Date: Wed Feb 4 18:57:38 2026 -0300</code>
+                    </div>
+                    <p>El comando <strong>git log</strong> muestra el historial completo de commits del repositorio. Podemos ver información detallada como el hash completo del commit, el autor, la fecha y hora exacta, y el mensaje descriptivo. Esta herramienta es fundamental para revisar la evolución del proyecto y entender los cambios realizados a lo largo del tiempo.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Proyecto realizado por Agustin Daniel</p>
+    </footer>
 </body>
-<footer>
-    <p>2026 todos los derechos reservados </p>
-</footer>
-
 </html>
